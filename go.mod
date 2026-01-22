@@ -3,7 +3,9 @@ module github.com/benaleo/goravelblog
 go 1.24.0
 
 require (
+	github.com/a-h/templ v0.3.977
 	github.com/gin-gonic/gin v1.10.1
+	github.com/go-faker/faker/v4 v4.7.0
 	github.com/goravel/framework v1.16.6
 	github.com/goravel/gin v1.4.0
 	github.com/goravel/mysql v1.4.0
@@ -56,7 +58,6 @@ require (
 	github.com/fsnotify/fsnotify v1.8.0 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.9 // indirect
 	github.com/gin-contrib/sse v1.0.0 // indirect
-	github.com/go-faker/faker/v4 v4.7.0 // indirect
 	github.com/go-logr/logr v1.4.2 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-playground/locales v0.14.1 // indirect
